@@ -1,0 +1,14 @@
+[
+  {"capability":"code","source":"github, same Lovable stack","outcome":"copied as-is; newer template files kept for server entry, button and select","status":"verified","next_action":null},
+  {"capability":"assets (images and 3D models)","source":"source project CDN","outcome":"152 files re-uploaded to this project","status":"verified","next_action":null},
+  {"capability":"schema (profiles, player_balances, add_mined)","source":"generated types; no SQL in repository","outcome":"migrate: recreated in Lovable Cloud","status":"applied; saving not exercised","next_action":"verify once a sign-in screen exists"},
+  {"capability":"records and users","source":"source project database","outcome":"migrate: not in repository","status":"pending","next_action":"owner says whether saved players matter, then exports them"},
+  {"capability":"auth identities","source":"source has no sign-in screen","outcome":"none configured","status":"pending","next_action":"owner decides whether sign-in is wanted"},
+  {"capability":"authorization","source":"implied by code","outcome":"own-rows-only rules recreated","status":"applied, unverified","next_action":"verify after first sign-in"},
+  {"capability":"uploaded file bytes","source":"none found","outcome":"n/a","status":"verified","next_action":null},
+  {"capability":"external providers","source":"Telegram Mini App script (display only)","outcome":"preserved","status":"copied","next_action":null},
+  {"capability":"public endpoints, callbacks, webhooks, schedules","source":"none found","outcome":"n/a","status":"verified","next_action":null},
+  {"capability":"secrets","source":"none beyond Cloud","outcome":"n/a","status":"verified","next_action":null},
+  {"capability":"cutover","source":"n/a","outcome":"n/a","status":"verified","next_action":null},
+  {"capability":"verification","source":"tests and preview","outcome":"see handoff","status":"in progress","next_action":null}
+]
