@@ -119,3 +119,8 @@
 - [x] Wraith: glide, flight, scythe, ground reap and strike from the air.
 - [x] Wraith grips the scythe with both hands for every strike (grip gap measured 0 in all strike poses).
 - [x] Keep both battleground models: the green wraith exactly as it was, and the new winged reaper beside it.
+
+- [x] Winged reaper: the spear-tipped rods hanging from its waist (what the owner calls the things below) are its legs; it walks forward, back, left and right on them.
+- [x] Winged reaper: diagonal chop from above with the scythe; the back bones come round the sides and stab in front.
+- [x] Winged reaper: the waist spears press down, bend and spring it up; two-handed strike at an enemy in the air, or a slash down at one on the ground.
+- [ ] Winged reaper's enemy: waits for the owner to say whom it fights (the green wraith or a model he will supply); until then it shows its attacks on empty air.
