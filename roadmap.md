@@ -118,3 +118,4 @@
 
 - [x] Wraith: glide, flight, scythe, ground reap and strike from the air.
 - [x] Wraith grips the scythe with both hands for every strike (grip gap measured 0 in all strike poses).
+- [x] Keep both battleground models: the green wraith exactly as it was, and the new winged reaper beside it.

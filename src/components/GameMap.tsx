@@ -27,6 +27,7 @@ const GolemWarrior = lazy(() => import('./GolemWarrior').then(m => ({ default: m
 const FireDragonCharacter = lazy(() => import('./FireDragonCharacter').then(m => ({ default: m.FireDragonCharacter })));
 const WarriorWoman = lazy(() => import('./WarriorWoman').then(m => ({ default: m.WarriorWoman })));
 const ShadowWraith = lazy(() => import('./ShadowWraith').then(m => ({ default: m.ShadowWraith })));
+const WingedReaper = lazy(() => import('./WingedReaper').then(m => ({ default: m.WingedReaper })));
 
 // Map world size in px; the map is shown at one fixed scale, a little larger than the screen.
 const WORLD_WIDTH = WORLD.width;
@@ -274,6 +275,7 @@ export function GameMap() {
         {!racing && <Suspense fallback={null}><FireDragonCharacter /></Suspense>}
         {!racing && <Suspense fallback={null}><WarriorWoman /></Suspense>}
         {!racing && <Suspense fallback={null}><ShadowWraith /></Suspense>}
+        {!racing && <Suspense fallback={null}><WingedReaper /></Suspense>}
         </div>
       </div>
       </TransformComponent>
